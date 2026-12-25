@@ -32,7 +32,6 @@ export default defineNuxtConfig({
 
   eslint: {
     config: {
-      // Oxfmt owns formatting (vp check).
       stylistic: false,
     },
   },
