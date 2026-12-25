@@ -3,7 +3,7 @@ import { en, pt_br } from "@nuxt/ui/locale";
 
 const { locale } = useI18n();
 const uiLocale = computed(() => (locale.value === "pt" ? pt_br : en));
-const localeHead = useLocaleHead({ seo: false });
+const localeHead = useLocaleHead();
 
 useHead(() => ({
   meta: [

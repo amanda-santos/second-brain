@@ -70,6 +70,19 @@ The schema and migrations live in `layers/base/server/database`.
 
 ## Production
 
+Vercel's Git integration deploys a preview for each pull request and production on merge to `main`. The build runs `vercel-build`, which applies pending migrations before building.
+
+The database is Neon Postgres, connected through the Neon-Managed Vercel integration. Each preview gets its own database branch.
+
+### Environment variables
+
+Neon sets these in Vercel. GitHub Actions needs no secrets.
+
+| Variable                | Use                                  |
+| ----------------------- | ------------------------------------ |
+| `DATABASE_URL`          | Pooled connection used by the app    |
+| `DATABASE_URL_UNPOOLED` | Direct connection used by migrations |
+
 Build the application for production:
 
 ```bash
