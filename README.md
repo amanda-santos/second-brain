@@ -27,7 +27,21 @@ npm create nuxt@latest -- -t ui
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=starter&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fstarter&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fstarter-dark.png&demo-url=https%3A%2F%2Fstarter-template.nuxt.dev%2F&demo-title=Nuxt%20Starter%20Template&demo-description=A%20minimal%20template%20to%20get%20started%20with%20Nuxt%20UI.)
 
+## Docker
+
+Runs the dev server and PostgreSQL 18, applying migrations on start:
+
+```bash
+docker compose up --build
+```
+
+The app is on `http://localhost:3000` and the database on port 5432; override them with `APP_PORT` and `DB_PORT`. After changing dependencies, add `--renew-anon-volumes` so the container picks up the new `node_modules`.
+
+To run the app outside Docker, start only the database with `docker compose up -d db`.
+
 ## Setup
+
+Use Node 24 (pinned in `.node-version`).
 
 Make sure to install the dependencies:
 
