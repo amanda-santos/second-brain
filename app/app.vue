@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { en, pt_br } from "@nuxt/ui/locale";
 
-const { locale } = useI18n();
+const { locale, t } = useI18n();
+const localePath = useLocalePath();
 const uiLocale = computed(() => (locale.value === "pt" ? pt_br : en));
 const localeHead = useLocaleHead();
 
@@ -83,12 +84,29 @@ const links = [
 
           <LocaleSwitcher class="hidden sm:flex" />
 
+          <UButton
+            :to="localePath('/account')"
+            icon="i-lucide-user"
+            :aria-label="t('auth.account')"
+            color="neutral"
+            variant="ghost"
+            class="hidden sm:inline-flex"
+          />
+
           <UColorModeButton />
         </template>
 
         <template #body>
           <UNavigationMenu :items="links" orientation="vertical" class="-mx-2.5" />
           <LocaleSwitcher class="mt-4 sm:hidden" />
+          <UButton
+            :to="localePath('/account')"
+            :label="t('auth.account')"
+            icon="i-lucide-user"
+            color="neutral"
+            variant="subtle"
+            class="mt-2 sm:hidden"
+          />
         </template>
       </UHeader>
 
