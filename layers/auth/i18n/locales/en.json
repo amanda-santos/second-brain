@@ -1,0 +1,28 @@
+{
+  "auth": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "createAccount": "Create account",
+    "haveAccount": "I already have an account",
+    "forgot": "Forgot your password?",
+    "account": "Your account",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New password",
+    "passwordHint": "At least 8 characters",
+    "sendLink": "Send link",
+    "savePassword": "Save password",
+    "checkEmail": "Check your email to confirm your account.",
+    "resetSent": "If that email has an account, we sent a link to reset the password.",
+    "passwordChanged": "Password changed. You can sign in now.",
+    "error": {
+      "credentials": "Wrong email or password.",
+      "notVerified": "Confirm your email first. We sent you a new link.",
+      "passwordLength": "The password must have between 8 and 128 characters.",
+      "invalidLink": "This link is invalid or has expired.",
+      "tooMany": "Too many attempts. Wait a moment and try again.",
+      "generic": "Something went wrong. Try again."
+    }
+  }
+}

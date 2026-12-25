@@ -1,0 +1,28 @@
+{
+  "auth": {
+    "signIn": "Entrar",
+    "signOut": "Sair",
+    "createAccount": "Criar conta",
+    "haveAccount": "Já tenho uma conta",
+    "forgot": "Esqueceu a senha?",
+    "account": "Sua conta",
+    "name": "Nome",
+    "email": "E-mail",
+    "password": "Senha",
+    "newPassword": "Nova senha",
+    "passwordHint": "Pelo menos 8 caracteres",
+    "sendLink": "Enviar link",
+    "savePassword": "Salvar senha",
+    "checkEmail": "Confira seu e-mail para confirmar a conta.",
+    "resetSent": "Se existir uma conta com esse e-mail, enviamos um link para redefinir a senha.",
+    "passwordChanged": "Senha alterada. Você já pode entrar.",
+    "error": {
+      "credentials": "E-mail ou senha incorretos.",
+      "notVerified": "Confirme seu e-mail antes. Enviamos um novo link.",
+      "passwordLength": "A senha deve ter entre 8 e 128 caracteres.",
+      "invalidLink": "Este link é inválido ou expirou.",
+      "tooMany": "Muitas tentativas. Aguarde um momento e tente de novo.",
+      "generic": "Algo deu errado. Tente novamente."
+    }
+  }
+}

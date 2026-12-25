@@ -83,6 +83,17 @@ Neon sets these in Vercel. GitHub Actions needs no secrets.
 | `DATABASE_URL`          | Pooled connection used by the app    |
 | `DATABASE_URL_UNPOOLED` | Direct connection used by migrations |
 
+Set these two yourself in Vercel, for Production and Preview:
+
+| Variable             | Use                                                   |
+| -------------------- | ----------------------------------------------------- |
+| `BETTER_AUTH_SECRET` | Signs sessions and tokens (`openssl rand -base64 32`) |
+| `RESEND_API_KEY`     | Sends the verification and password reset emails      |
+
+Emails come from `onboarding@resend.dev`, which only delivers to the address of the Resend account. To email anyone else, verify a domain in Resend and set `EMAIL_FROM`.
+
+Locally, without `RESEND_API_KEY`, the email links are printed to the server console.
+
 Build the application for production:
 
 ```bash
