@@ -1,11 +1,18 @@
 <script setup lang="ts">
-useHead({
-  meta: [{ name: "viewport", content: "width=device-width, initial-scale=1" }],
-  link: [{ rel: "icon", href: "/favicon.ico" }],
-  htmlAttrs: {
-    lang: "en",
-  },
-});
+import { en, pt_br } from "@nuxt/ui/locale";
+
+const { locale } = useI18n();
+const uiLocale = computed(() => (locale.value === "pt" ? pt_br : en));
+const localeHead = useLocaleHead({ seo: false });
+
+useHead(() => ({
+  meta: [
+    { name: "viewport", content: "width=device-width, initial-scale=1" },
+    ...(localeHead.value.meta ?? []),
+  ],
+  link: [{ rel: "icon", href: "/favicon.ico" }, ...(localeHead.value.link ?? [])],
+  htmlAttrs: localeHead.value.htmlAttrs,
+}));
 
 const title = "Nuxt Starter Template";
 const description =
@@ -40,7 +47,7 @@ const links = [
 </script>
 
 <template>
-  <UApp>
+  <UApp :locale="uiLocale">
     <div class="flex flex-col min-h-screen">
       <UHeader :ui="{ root: 'border-transparent' }">
         <template #left>
@@ -74,11 +81,14 @@ const links = [
             variant="ghost"
           />
 
+          <LocaleSwitcher class="hidden sm:flex" />
+
           <UColorModeButton />
         </template>
 
         <template #body>
           <UNavigationMenu :items="links" orientation="vertical" class="-mx-2.5" />
+          <LocaleSwitcher class="mt-4 sm:hidden" />
         </template>
       </UHeader>
 
