@@ -1,10 +1,8 @@
-// @ts-check
 import oxlint from "eslint-plugin-oxlint";
 // oxlint-disable-next-line import/no-named-as-default -- Nuxt's documented import
 import withNuxt from "./.nuxt/eslint.config.mjs";
 import { lintConfig } from "./lint.config.ts";
 
-// Only rules Oxlint can't run live here. Formatting belongs to Oxfmt.
 export default withNuxt(
   {
     files: ["**/*.{ts,vue}"],

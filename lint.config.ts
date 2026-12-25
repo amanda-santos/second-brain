@@ -1,6 +1,5 @@
 import type { OxlintConfig } from "vite-plus/lint";
 
-// Shared with eslint.config.mjs, which turns off every ESLint rule listed here.
 export const lintConfig = {
   plugins: ["eslint", "typescript", "unicorn", "oxc", "import", "vue", "vitest"],
   jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
