@@ -43,6 +43,17 @@ Start the development server on `http://localhost:3000`:
 pnpm dev
 ```
 
+## Database
+
+PostgreSQL 18 with Drizzle ORM. Copy `.env.example` to `.env` and set `DATABASE_URL`. In production, `DATABASE_URL` is the pooled connection and `DATABASE_URL_UNPOOLED` the direct one, used by migrations.
+
+```bash
+pnpm db:generate  # create a migration from schema changes
+pnpm db:migrate   # apply pending migrations
+```
+
+The schema and migrations live in `layers/base/server/database`.
+
 ## Production
 
 Build the application for production:
