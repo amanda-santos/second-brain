@@ -1,5 +1,7 @@
 {
-  "language": { "label": "Language" },
+  "language": {
+    "label": "Language"
+  },
   "mealType": {
     "breakfast": "Breakfast",
     "lunch": "Lunch",
@@ -20,5 +22,10 @@
     "biologics": "Biologics",
     "corticosteroids": "Corticosteroids",
     "antispasmodics": "Antispasmodics"
+  },
+  "disclaimer": {
+    "title": "This app does not give medical advice",
+    "description": "It helps you record symptoms, food and bowel habits to share with your healthcare team. It does not diagnose conditions, and its educational content does not replace a doctor or a dietitian.",
+    "redFlags": "Contact a healthcare professional if you notice blood in your stool, unexplained weight loss, anemia, diarrhea that does not stop, or symptoms that are new or getting worse."
   }
 }

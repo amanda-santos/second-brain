@@ -1,5 +1,7 @@
 {
-  "language": { "label": "Idioma" },
+  "language": {
+    "label": "Idioma"
+  },
   "mealType": {
     "breakfast": "Café da manhã",
     "lunch": "Almoço",
@@ -20,5 +22,10 @@
     "biologics": "Biológicos",
     "corticosteroids": "Corticoides",
     "antispasmodics": "Antiespasmódicos"
+  },
+  "disclaimer": {
+    "title": "Este app não oferece orientação médica",
+    "description": "Ele ajuda você a registrar sintomas, alimentação e hábitos intestinais para compartilhar com a sua equipe de saúde. Não diagnostica doenças, e o conteúdo educativo não substitui médico nem nutricionista.",
+    "redFlags": "Procure um profissional de saúde se notar sangue nas fezes, perda de peso sem explicação, anemia, diarreia que não passa ou sintomas novos ou que estejam piorando."
   }
 }
