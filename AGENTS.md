@@ -33,3 +33,7 @@ release. Add a tool name to select part of the graph. For example, run
 ## Code comments
 
 Add a comment only to explain complex code or to justify disabling a lint rule.
+
+## File naming
+
+Name files, including Vue components, in kebab-case. Root documents such as `README.md` and `GLOSSARY.md` keep their conventional names.

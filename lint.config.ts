@@ -11,6 +11,7 @@ export const lintConfig = {
     "vite-plus/prefer-vite-plus-imports": "error",
     complexity: ["error", { max: 10 }],
     "no-nested-ternary": "error",
+    "unicorn/filename-case": ["error", { case: "kebabCase" }],
     "no-console": ["error", { allow: ["warn", "error"] }],
     "typescript/no-explicit-any": "error",
     "typescript/consistent-type-assertions": ["error", { assertionStyle: "never" }],
