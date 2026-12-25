@@ -34,10 +34,8 @@ export default defineNuxtConfig({
 
   eslint: {
     config: {
-      stylistic: {
-        commaDangle: "never",
-        braceStyle: "1tbs",
-      },
+      // Oxfmt owns formatting (vp check).
+      stylistic: false,
     },
   },
 });
