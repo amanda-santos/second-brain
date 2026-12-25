@@ -5,17 +5,17 @@
   --font-sans: "Public Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  --color-green-50: #effdf5;
-  --color-green-100: #d9fbe8;
-  --color-green-200: #b3f5d1;
-  --color-green-300: #75edae;
-  --color-green-400: #00dc82;
-  --color-green-500: #00c16a;
-  --color-green-600: #00a155;
-  --color-green-700: #007f45;
-  --color-green-800: #016538;
-  --color-green-900: #0a5331;
-  --color-green-950: #052e16;
+  --color-brand-50: oklch(97.5% 0.012 298);
+  --color-brand-100: oklch(94.5% 0.028 298);
+  --color-brand-200: oklch(89.5% 0.055 298);
+  --color-brand-300: oklch(81.5% 0.095 298);
+  --color-brand-400: oklch(73% 0.125 298);
+  --color-brand-500: oklch(54% 0.15 298);
+  --color-brand-600: oklch(48% 0.145 298);
+  --color-brand-700: oklch(42% 0.13 298);
+  --color-brand-800: oklch(36% 0.108 298);
+  --color-brand-900: oklch(30% 0.085 298);
+  --color-brand-950: oklch(21% 0.062 298);
 }
 
 @layer theme {
