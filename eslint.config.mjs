@@ -1,3 +1,4 @@
+// @ts-check
 import oxlint from "eslint-plugin-oxlint";
 // oxlint-disable-next-line import/no-named-as-default -- Nuxt's documented import
 import withNuxt from "./.nuxt/eslint.config.mjs";
