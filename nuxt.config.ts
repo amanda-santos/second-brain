@@ -14,8 +14,6 @@ export default defineNuxtConfig({
     enabled: true,
   },
 
-  css: ["~/assets/css/main.css"],
-
   ui: {
     eslint: {
       rules: {
