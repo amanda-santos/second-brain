@@ -1,0 +1,24 @@
+{
+  "language": { "label": "Language" },
+  "mealType": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack"
+  },
+  "condition": {
+    "crohn": "Crohn's disease",
+    "ulcerativeColitis": "Ulcerative colitis",
+    "ibs": "Irritable bowel syndrome (IBS)",
+    "sibo": "Small intestinal bacterial overgrowth (SIBO)",
+    "imo": "Intestinal methanogen overgrowth (IMO)",
+    "sifo": "Small intestinal fungal overgrowth (SIFO)",
+    "dysbiosis": "Gut dysbiosis"
+  },
+  "medicationClass": {
+    "aminosalicylates": "Aminosalicylates",
+    "biologics": "Biologics",
+    "corticosteroids": "Corticosteroids",
+    "antispasmodics": "Antispasmodics"
+  }
+}

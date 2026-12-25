@@ -1,0 +1,24 @@
+{
+  "language": { "label": "Idioma" },
+  "mealType": {
+    "breakfast": "Café da manhã",
+    "lunch": "Almoço",
+    "dinner": "Jantar",
+    "snack": "Lanche"
+  },
+  "condition": {
+    "crohn": "Doença de Crohn",
+    "ulcerativeColitis": "Retocolite ulcerativa",
+    "ibs": "Síndrome do intestino irritável (SII)",
+    "sibo": "Supercrescimento bacteriano do intestino delgado (SIBO)",
+    "imo": "Supercrescimento de metanogênicos intestinais (IMO)",
+    "sifo": "Supercrescimento fúngico do intestino delgado (SIFO)",
+    "dysbiosis": "Disbiose intestinal"
+  },
+  "medicationClass": {
+    "aminosalicylates": "Aminossalicilatos",
+    "biologics": "Biológicos",
+    "corticosteroids": "Corticoides",
+    "antispasmodics": "Antiespasmódicos"
+  }
+}
