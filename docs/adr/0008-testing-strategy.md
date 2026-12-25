@@ -23,8 +23,8 @@ No 100% coverage target; prioritize domain and critical flows.
 CI pipeline:
 
 - On each **PR:** install → lint (oxlint then eslint) → typecheck → unit/component tests → build → e2e, with **Postgres as a service container** for database-touching tests.
-- On **merge to `main`:** deploy to Vercel.
-- Secrets (Vercel token, production database URL) are provided by the repository owner; the workflow and required-secret list are documented, but secrets are never created by the agent.
+- On **merge to `main`:** Vercel's Git integration deploys to production; no deploy workflow or GitHub secrets.
+- Database variables are set in Vercel by the Neon integration; secrets are never created by the agent.
 
 ## Consequences
 
