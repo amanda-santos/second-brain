@@ -16,9 +16,9 @@ The app serves people living with chronic gut conditions, often distressing. The
 
 ## Decision
 
-Use a **sober, desaturated purple/violet** as the primary brand color, for its recognized link to IBD awareness (Purple May) and its calm, distinctive tone. Neutral is a slightly cool gray (`slate`). Blue is a supporting/informational accent. Illustrations are soft flat/line style — prominent on the landing page and empty states, restrained inside the diary. Light and dark mode from the start.
+Use a **sober, desaturated purple/violet** as the primary brand color, for its recognized link to IBD awareness (Purple May) and its calm, distinctive tone. Neutral is `mauve`, a muted purplish gray. Blue is a supporting/informational accent. Illustrations are soft flat/line style — prominent on the landing page and empty states, restrained inside the diary. Light and dark mode from the start.
 
-(Exact Nuxt UI v4 color-name and custom-brand-color mechanics confirmed separately before implementation.)
+The primary color is a custom palette, `brand`, defined in the `base` layer (`main.css`), because the stock Tailwind `violet` and `purple` are too saturated.
 
 ## Consequences
 
