@@ -28,6 +28,12 @@ export default defineNuxtConfig({
     "/": { prerender: true },
   },
 
+  typescript: {
+    nodeTsConfig: {
+      include: ["../*.config.ts"],
+    },
+  },
+
   compatibilityDate: "2026-06-30",
 
   eslint: {
