@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import { emailLocale } from "../../shared/utils/email-locale";
+import { claimEmailSend } from "./claim-email-send";
 
 const messages = {
   verify: {
@@ -13,6 +14,8 @@ const messages = {
 };
 
 export async function sendAuthEmail(kind: keyof typeof messages, to: string, link: string) {
+  if (!(await claimEmailSend(kind, to))) return;
+
   const { subject, text } = messages[kind][emailLocale(link)];
   const apiKey = process.env.RESEND_API_KEY;
 

@@ -18,7 +18,7 @@
     "passwordChanged": "Senha alterada. Você já pode entrar.",
     "error": {
       "credentials": "E-mail ou senha incorretos.",
-      "notVerified": "Confirme seu e-mail antes. Enviamos um novo link.",
+      "notVerified": "Confirme seu e-mail antes. Procure o link na sua caixa de entrada.",
       "passwordLength": "A senha deve ter entre 8 e 128 caracteres.",
       "invalidLink": "Este link é inválido ou expirou.",
       "tooMany": "Muitas tentativas. Aguarde um momento e tente de novo.",
