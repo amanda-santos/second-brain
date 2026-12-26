@@ -18,7 +18,7 @@
     "passwordChanged": "Password changed. You can sign in now.",
     "error": {
       "credentials": "Wrong email or password.",
-      "notVerified": "Confirm your email first. We sent you a new link.",
+      "notVerified": "Confirm your email first. Check your inbox for the link.",
       "passwordLength": "The password must have between 8 and 128 characters.",
       "invalidLink": "This link is invalid or has expired.",
       "tooMany": "Too many attempts. Wait a moment and try again.",

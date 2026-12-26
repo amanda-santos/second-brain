@@ -92,6 +92,8 @@ Set these two yourself in Vercel, for Production and Preview:
 
 Emails come from `onboarding@resend.dev`, which only delivers to the address of the Resend account. To email anyone else, verify a domain in Resend and set `EMAIL_FROM`.
 
+Each address gets at most one email per minute and five per day of each kind (verification, password reset). Extra requests are dropped without changing the response.
+
 Locally, without `RESEND_API_KEY`, the email links are printed to the server console.
 
 Build the application for production:
